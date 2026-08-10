@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-do list App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="phone">
+        <div class="container">
+
+            <header class="topbar">
+                <span class="eyebrow">TO-DO LIST SAYA</span>
+                <span class="tanggal" id="tanggalHariIni"></span>
+            </header>
+
+            <h1 id="judulUtama">MEMUAT<br>TUGAS…</h1>
+
+            <div class="form-tambah">
+                <input type="text" id="inputTugas" placeholder="Tulis tugas baru..">
+                <button onclick="tambahTugas()" aria-label="Tambah tugas">+</button>
+            </div>
+
+            <div class="daftar-wrap">
+                <ul id="daftarTugas"></ul>
+            </div>
+
+        </div>
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
