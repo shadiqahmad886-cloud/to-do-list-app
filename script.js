@@ -100,7 +100,7 @@ function perbaruiJudul() {
     let belum = daftarTugas.filter((t) => !t.selesai).length;
 
     if (daftarTugas.length === 0) {
-        judul.innerHTML = "MULAI<br>TUGAS BARU";
+        judul.innerHTML = "DAFTAR<br>TUGAS SAYA";
     } else if (belum === 0) {
         judul.innerHTML = "SEMUA TUGAS<br>SUDAH <span class=\"angka\">SELESAI</span> 🎉";
     } else {

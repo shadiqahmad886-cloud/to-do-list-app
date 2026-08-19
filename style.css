@@ -2,17 +2,17 @@
 :root {
     --bg: #e8eaf7;
     --ink: #1c1c26;
-    --muted: #8b8b9c;
-    --purple: #7b7ff0;
-    --purple-dark: #6165e0;
+    --muted: #7a7af4;
+    --purple: #1f24b9;
+    --purple-dark: #ad61e0;
     --mint: #bdeedb;
-    --mint-ink: #1c6a52;
+    --mint-ink: #1c6a5d;
     --lavender: #dadcfb;
     --lavender-ink: #4b4fb0;
     --cream: #f7e7ad;
-    --cream-ink: #8a6b16;
+    --cream-ink: #ecbc38;
     --pink: #f6d6e3;
-    --pink-ink: #a13d6a;
+    --pink-ink: #ff89be;
     --card-radius: 18px;
     --font: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
 }
